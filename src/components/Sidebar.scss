@@ -1,0 +1,122 @@
+.sidebar {
+    width: 220px;
+    background: var(--card-bg);
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--card-border);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.03);
+
+    /*two*/
+    width: 260px;
+    background: var(--dark);
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 2rem;
+        padding: 0 0.5rem;
+
+        /*two*/
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 2rem;
+        padding: 0 1rem;
+        .logo-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+
+            /*two*/
+            font-size: 2rem;
+			color: var(--secondary);
+        }
+
+        .logo-text {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--dark);
+
+            /*two*/
+            font-size: 1.5rem;
+			font-weight: 700;
+			background: linear-gradient(to right, var(--primary), var(--secondary));
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+        }
+    }
+
+    .nav-links {
+        list-style: none;
+        margin-top: 1rem;
+
+        /*two*/
+        margin-top: 2rem;
+        .nav-item {
+            margin-bottom: 0.25rem;
+
+            /*two*/
+            margin-bottom: 0.5rem;
+
+            .nav-link {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                padding: 0.7rem 0.8rem;
+                border-radius: 8px;
+                text-decoration: none;
+                color: #64748b;
+                transition: all 0.2s ease;
+                font-size: 0.9rem;
+
+                /*two*/
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                padding: 0.8rem 1rem;
+                border-radius: 8px;
+                text-decoration: none;
+                color: var(--gray);
+                transition: all 0.3s ease;
+
+                &:hover, &.active {
+                    background: #f1f5f9;
+                    color: var(--primary);
+
+                    /*two*/
+                    background: rgba(42, 87, 197, 0.15);
+					color: var(--light);
+                }
+
+                &.active {
+                    /*one*/
+                    font-weight: 500;
+
+                    /*two*/
+                    border-left: 4px solid var(--primary);
+                }
+                .nav-icon {
+                    font-size: 1rem;
+                    width: 20px;
+
+                    /*two*/
+                    font-size: 1.2rem;
+					width: 24px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        width: 100%;
+        padding: 1rem;
+
+        position: fixed;
+        z-index: 2;
+        top: -100%;
+    }
+}
